@@ -7,7 +7,7 @@ f**k, sh1t) using a regex baseline, three classical ML models, and a
 fine-tuned DistilBERT model, with a Streamlit web interface for testing.
 
 ## Live demo
-_(add the Hugging Face Spaces link here once deployment is live)_
+[Click Here To Try](https://huggingface.co/spaces/Louviette/profanity-detection)
 
 ## Requirements
 - Python 3.10+
